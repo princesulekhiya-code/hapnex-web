@@ -12,6 +12,7 @@ import { processSteps } from '../data/process';
 import MagneticButton from '../components/ui/MagneticButton';
 import AnimatedCounter from '../components/ui/AnimatedCounter';
 import ServicesSection from '../components/sections/ServicesSection';
+import TrustMarquee from '../components/sections/TrustMarquee';
 
 import { useNavigate } from 'react-router-dom';
 
@@ -178,6 +179,8 @@ const HomePage: React.FC = () => {
           </div>
         </div>
       </section >
+
+      <TrustMarquee />
 
       {/* Services Section */}
       <ServicesSection />
