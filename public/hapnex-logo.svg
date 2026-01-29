@@ -1,0 +1,18 @@
+<svg width="200" height="60" viewBox="0 0 200 60" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Hexagon Border -->
+  <path d="M30 10 L45 18 L45 34 L30 42 L15 34 L15 18 Z" stroke="#06b6d4" stroke-width="2" fill="none"/>
+  
+  <!-- H with Arrows -->
+  <g transform="translate(18, 18)">
+    <!-- Left Arrow -->
+    <path d="M0 8 L6 2 L6 14 Z" fill="#06b6d4"/>
+    
+    <!-- H Letter -->
+    <rect x="8" y="0" width="2" height="16" fill="#ffffff"/>
+    <rect x="8" y="7" width="8" height="2" fill="#3b82f6"/>
+    <rect x="14" y="0" width="2" height="16" fill="#ffffff"/>
+    
+    <!-- Right Arrow -->
+    <path d="M18 0 L24 8 L18 16 Z" fill="#3b82f6"/>
+  </g>
+</svg>
